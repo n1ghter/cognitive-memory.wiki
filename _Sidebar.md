@@ -1,11 +1,11 @@
 ﻿### Cognitive Memory Wiki
-- [[Home]]
-- [[Architecture-v2|Architecture v2.0]]
-- [[Architecture-Decisions|ADRs & Determinism]]
-- [[Research-2026|2026 Empirical Research]]
-- [[Harness-and-Evals|Harness & Evals]]
-- [[Cross-Tool-Setup|Cross-Tool Setup]]
-- [[Contributing-and-Board|Board & Contributing]]
+- [Home](Home)
+- [Architecture v2.0](Architecture-v2)
+- [ADRs & Determinism](Architecture-Decisions)
+- [2026 Empirical Research](Research-2026)
+- [Harness & Evals](Harness-and-Evals)
+- [Cross-Tool Setup](Cross-Tool-Setup)
+- [Board & Contributing](Contributing-and-Board)
 
 ### Live GitHub Links
 - [Engineering Board (Project)](https://github.com/users/n1ghter/projects/1)
